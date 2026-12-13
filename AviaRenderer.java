@@ -1,7 +1,7 @@
-package com.avia.mod.client;
+package com.example.aviamod.client;
 
-import com.avia.mod.AviaEntity;
-import com.avia.mod.AviaMod;
+import com.example.aviamod.AviaEntity;
+import com.example.aviamod.AviaMod;
 import net.minecraft.client.render.entity.BipedEntityRenderer;
 import net.minecraft.client.render.entity.EntityRendererFactory;
 import net.minecraft.client.render.entity.model.EntityModelLayers;
