@@ -1,6 +1,6 @@
-package com.avia.mod.client;
+package com.example.aviamod.client;
 
-import com.avia.mod.AviaEntity;
+import com.example.aviamod.AviaEntity;
 import net.fabricmc.fabric.api.client.rendering.v1.HudRenderCallback;
 import net.minecraft.client.MinecraftClient;
 import net.minecraft.client.gui.DrawContext;
@@ -40,7 +40,7 @@ public class MeterHudOverlay implements HudRenderCallback {
     private void drawMeter(DrawContext context, MinecraftClient client, String label, int value, int x, int y, int width, int height, int color) {
         // Draw label text
         context.drawTextWithShadow(client.textRenderer, label + ": " + value + "%", x, y, 0xFFFFFF);
-        
+
         int barY = y + 9;
         // Dark background border
         context.fill(x - 1, barY - 1, x + width + 1, barY + height + 1, 0xAA000000);
