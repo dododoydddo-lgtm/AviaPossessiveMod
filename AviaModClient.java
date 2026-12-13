@@ -1,6 +1,6 @@
-package com.avia.mod.client;
+package com.example.aviamod.client;
 
-import com.avia.mod.AviaMod;
+import com.example.aviamod.AviaMod;
 import net.fabricmc.api.ClientModInitializer;
 import net.fabricmc.fabric.api.client.rendering.v1.EntityRendererRegistry;
 import net.fabricmc.fabric.api.client.rendering.v1.HudRenderCallback;
@@ -15,4 +15,3 @@ public class AviaModClient implements ClientModInitializer {
         HudRenderCallback.EVENT.register(new MeterHudOverlay());
     }
 }
-
